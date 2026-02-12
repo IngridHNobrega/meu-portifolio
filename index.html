@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Ingrid Nóbrega</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+<img src="images/plantinha.png" class="fixed-plant floating" alt="Decoração Natural" />
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="images/logo.png" alt="Logo Ingrid" />
+  </div>
+  <ul class="menu">
+    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+    <li><a href="#projetos" class="nav-link">Projetos</a></li>
+    <li><a href="#contato" class="nav-link">Contato</a></li>
+  </ul>
+</nav>
+
+<header class="hero-moon">
+  <div class="glass-container">
+    <h1>OI! Sou a Ingrid, seja bem vindo(a).</h1>
+    <h2> Eu acredito que inovar exige ir além do olhar imediato sobre tecnologias e compreender seus impactos sociais e técnicos.
+    </h2>
+    <p>
+      Cultivando e transformando ideias em soluções tecnológicas práticas, fluidas, escaláveis e com propósito.
+    </p>
+
+    <div class="buttons">
+      <a href="curriculo.pdf" class="btn primary">Ver Currículo</a>
+      <a href="https://github.com/" class="btn secondary">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section id="sobre" class="content-section">
+  <div class="card glass">
+    <h2>Sobre Mim</h2>
+    <p>
+      Assim como na natureza, o mundo digital também está em constante evolução. 
+      Sou estudante de Engenharia Informática pela UAB e Análise e Desenvolvimento de Sistemas pela PUC,
+      focada em criar experiências digitais que sejam vivas, inteligentes e funcionais. 
+      Eu estudo tecnologia desde 2023, me interesso por IA, Segurança da Informação, Dados e 
+      Aprendizado de Máquina,
+      mas meu coração também tem uma quedinha por FrontEnd, UI/UX, como você vai perceber por aqui. 
+      Sente-se, vai ser um prazer dividir os meus projetos acadêmicos com você.
+    </p>
+  </div>
+</section>
+
+<section id="projetos" class="content-section">
+  <h2>Jardim de Projetos</h2>
+  <p class="subtitle">Clique para expandir os detalhes</p>
+
+  <div class="galeria">
+    <div class="organic-frame frame-1">
+      <img src="images/projeto1.png" alt="Projeto 1" />
+    </div>
+    <div class="organic-frame frame-2">
+      <img src="images/projeto2.jpg" alt="Projeto 2" />
+    </div>
+    <div class="organic-frame frame-3">
+      <img src="images/projeto3.jpg" alt="Projeto 3" />
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="content-section">
+  <div class="card glass">
+    <h2>Gostaria de entrar em contato??</h2>
+    <form>
+      <div class="input-group">
+        <input type="text" required />
+        <label>Seu nome</label>
+      </div>
+      <div class="input-group">
+        <input type="email" required />
+        <label>Seu email</label>
+      </div>
+      <textarea placeholder="Sua mensagem..."></textarea>
+      <button type="submit" class="btn primary">Enviar Mensagem</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Ingrid Nóbrega | Feito com 🌿 e código.</p>
+</footer>
+
+<div class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-img" />
+</div>
+
+<script src="script.js"></script>
+<script>
+  feather.replace()
+</script>
+</body>
+</html>
